@@ -53,8 +53,18 @@ The **principle of least privilege** appears again here: give people only the ac
 
 **Threat modeling** looks at a system the way an attacker would. The course uses **PASTA** (Process for Attack Simulation and Threat Analysis), which has seven stages: define objectives, define the technical scope, break the application down, analyze threats, analyze vulnerabilities, model attacks, and analyze risk and impact.
 
-## Practice topics in this course
-Classifying assets on a home network, scoring risks by likelihood and severity, improving authentication and authorization for a small business, creating hash values, and applying the PASTA framework.
+## Activities in this course
+Seven hands-on activities came from this course. The vulnerability assessment report is a portfolio activity (⭐).
+
+| Activity | What it shows |
+|---|---|
+| [Home Asset Inventory](../activities/home-asset-inventory/) | Classifying devices on a home network by sensitivity |
+| [Risk Register: Bank](../activities/risk-register-bank/) | Scoring and ranking risks by likelihood and severity |
+| [Data Leak Worksheet: Least Privilege](../activities/data-leak-worksheet/) | Finding a failed control in a data leak (NIST AC-6) |
+| [Access Control Worksheet](../activities/access-control-worksheet/) | Investigating a suspicious payroll change and fixing access |
+| ⭐ [Vulnerability Assessment Report](../activities/vulnerability-assessment-report/) | Ranking threats to a public database server and planning fixes |
+| [Parking Lot USB Exercise](../activities/parking-lot-usb-exercise/) | Thinking like an attacker about a found USB drive |
+| [PASTA Threat Model](../activities/pasta-threat-model/) | Applying the seven PASTA stages to a marketplace app |
 
 ## What I learned
 This was the course that made the attacker's point of view clear to me. I learned how to classify assets and why encryption, hashing and access control protect them, how vulnerabilities are found and managed, and how threats like phishing, malware and injection work. I also learned that threat modeling is a good habit: it is cheaper to think about how something could be attacked before it is built than after it is breached.

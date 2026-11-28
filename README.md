@@ -78,6 +78,13 @@ Hands-on activities from the Google Cybersecurity Certificate. ⭐ marks the cou
 | 7 | [Incident Report Analysis: NIST CSF](coursera-google-cybersecurity/activities/incident-report-analysis-nist-csf/) | Applying the five NIST CSF functions to an ICMP flood | Course 3 | ⭐ Portfolio activity |
 | 8 | [File Permissions in Linux](coursera-google-cybersecurity/activities/linux-file-permissions/) | Reading permission strings and fixing them with `chmod` | Course 4 | ⭐ Portfolio activity |
 | 9 | [Apply Filters to SQL Queries](coursera-google-cybersecurity/activities/sql-filters/) | Filtering login and employee data with AND, OR, NOT and LIKE | Course 4 | ⭐ Portfolio activity |
+| 10 | [Home Asset Inventory](coursera-google-cybersecurity/activities/home-asset-inventory/) | Classifying devices on a home network by sensitivity | Course 5 | Hands-on activity |
+| 11 | [Risk Register: Bank](coursera-google-cybersecurity/activities/risk-register-bank/) | Scoring and ranking risks by likelihood and severity | Course 5 | Hands-on activity |
+| 12 | [Data Leak Worksheet: Least Privilege](coursera-google-cybersecurity/activities/data-leak-worksheet/) | Finding a failed control in a data leak (NIST AC-6) | Course 5 | Hands-on activity |
+| 13 | [Access Control Worksheet](coursera-google-cybersecurity/activities/access-control-worksheet/) | Investigating a suspicious payroll change and fixing access | Course 5 | Hands-on activity |
+| 14 | [Vulnerability Assessment Report](coursera-google-cybersecurity/activities/vulnerability-assessment-report/) | Ranking threats to a public database server and planning fixes | Course 5 | ⭐ Portfolio activity |
+| 15 | [Parking Lot USB Exercise](coursera-google-cybersecurity/activities/parking-lot-usb-exercise/) | Thinking like an attacker about a found USB drive | Course 5 | Hands-on activity |
+| 16 | [PASTA Threat Model](coursera-google-cybersecurity/activities/pasta-threat-model/) | Applying the seven PASTA stages to a marketplace app | Course 5 | Hands-on activity |
 
 ## 📝 Lab write-ups
 
