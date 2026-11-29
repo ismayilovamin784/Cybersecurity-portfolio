@@ -59,7 +59,7 @@ Cybersecurity protects networks, devices, people and data from misuse. The CIA t
 Many attacks, like phishing, vishing and USB baiting, are social engineering. They trick people instead of breaking technology. The course also introduced frameworks, controls, ethics and what an entry-level security analyst does.
 
 ## How I can use this in real life
-This connects to why I started. Phishing messages, suspicious links, weak passwords and missing two-step verification are things I can now recognize and explain.
+This connects to why I started. Phishing messages, suspicious links, weak passwords and missing two-step verification are things I can now recognize. I also added MFA and two-step verification to my Google accounts and my other accounts.
 
 ## Portfolio activity: professional statement
 At the end of this course I wrote a short professional statement that says who I am and why I chose cybersecurity.

@@ -46,3 +46,6 @@ A related portfolio project is planned: [Project 3: Log Analysis with Python](..
 
 ## What I learned
 Python basics for security work: read a file, find a pattern, make a decision and repeat it for every line. For debugging, read the error message first.
+
+## What I liked
+Python was my favorite course. I enjoy writing code and fixing its errors, and it makes me really happy when a long program I wrote finally works at the end. I also use Python on my own, outside the course.

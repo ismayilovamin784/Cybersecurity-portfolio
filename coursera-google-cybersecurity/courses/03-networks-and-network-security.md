@@ -65,3 +65,6 @@ Five hands-on activities came from this course. The last one is a portfolio acti
 
 ## What I learned
 The course moves from theory to real infrastructure: the TCP/IP layers, firewalls, VPNs, proxies, security zones, and attacks such as DoS and IP spoofing. One pattern worth remembering is that many attacks work because a system still has default settings or unneeded services. Basic hardening blocks a lot of them.
+
+## What was hard
+Networking was the hardest part for me. Even the simple parts didn't click at first, and I kept mixing up protocols and ports and making mistakes with them. Taking notes, watching videos and following channels like NetworkChuck helped until it made sense.

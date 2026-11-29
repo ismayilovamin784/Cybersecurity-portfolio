@@ -41,6 +41,10 @@
 | Threats and defense | 5 and 6 | Where are the weaknesses, and how do we detect and respond to attacks? |
 | Automation and career | 7, 8 and 9 | How do I automate work, communicate and get started in the field? |
 
+## 🗓️ How I studied
+
+The material was slow to understand at the start. I took notes, watched videos for hours and asked for advice on Reddit until things made sense. Most weeks I studied at least 4 days, about 5 hours on those days, and sometimes more.
+
 ## 📝 Overall summary
 
 The certificate covers entry-level security work from start to finish. It begins with the basic goals of security (confidentiality, integrity and availability) and how organizations manage risk with frameworks such as NIST. It then builds the technical base: how networks carry data and get attacked, how to work in Linux and query databases with SQL. After that it looks at assets, vulnerabilities and threats, and at how analysts detect and respond to incidents with IDS and SIEM tools. The last courses add Python automation, professional skills such as escalation and communication, and job search preparation.

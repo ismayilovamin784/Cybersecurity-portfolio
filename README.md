@@ -94,8 +94,10 @@ These are planned, not done yet. I would rather list them honestly than show emp
 
 ## 🧰 Skills
 
-- **Covered in my courses:** security risk management · Linux and SQL basics · Python basics · networking fundamentals · critical infrastructure protection basics
-- **Tools:** Git and GitHub · learning Nmap and Wireshark
+- **Use most:** Linux and Python, also on my own outside the courses
+- **Used in my courses:** tcpdump, Wireshark and VirusTotal
+- **Covered in my courses:** security risk management · SQL basics · networking fundamentals · critical infrastructure protection basics
+- **Also:** Git and GitHub
 
 ## 📫 Contact
 
