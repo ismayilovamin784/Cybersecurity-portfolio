@@ -54,13 +54,12 @@ The common thread is **social engineering**: attacks often exploit human mistake
 - **Order of volatility**: when collecting digital evidence, the most fragile data should be preserved first.
 
 ## What I learned
-In Course 1 I learned what cybersecurity really means: protecting networks, devices, people and data from misuse. I learned the CIA triad (confidentiality, integrity and availability), which is a simple way to think about what we are protecting. I also learned that many attacks, like phishing, vishing and USB baiting, are social engineering: they trick people instead of breaking technology. The course also introduced security frameworks, controls and ethics, and showed me what an entry-level security analyst does and which tools they use, such as SIEM.
+Cybersecurity protects networks, devices, people and data from misuse. The CIA triad (confidentiality, integrity and availability) is the simple model for what is being protected.
 
-## What was difficult or interesting
-The most interesting part for me was social engineering. I used to think hacking was only technical, but I learned that attackers often just manipulate people. The hardest part was remembering all the attack types and their names, so I organized them in a table in my notes.
+Many attacks, like phishing, vishing and USB baiting, are social engineering. They trick people instead of breaking technology. The course also introduced frameworks, controls, ethics and what an entry-level security analyst does.
 
 ## How I can use this in real life
-I can use this to protect myself and my family. I can now recognize phishing messages and suspicious links, I understand why strong, unique passwords and two-step verification matter, and I think before sharing personal information online. After my mom's social media account was hacked, I understand better how such attacks work and how to help my family keep their accounts safer.
+This connects to why I started. Phishing messages, suspicious links, weak passwords and missing two-step verification are things I can now recognize and explain.
 
 ## Portfolio activity: professional statement
 At the end of this course I wrote a short professional statement that says who I am and why I chose cybersecurity.

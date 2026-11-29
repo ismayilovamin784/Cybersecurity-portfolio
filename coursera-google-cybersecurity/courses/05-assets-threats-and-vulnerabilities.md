@@ -67,4 +67,4 @@ Seven hands-on activities came from this course. The vulnerability assessment re
 | [PASTA Threat Model](../activities/pasta-threat-model/) | Applying the seven PASTA stages to a marketplace app |
 
 ## What I learned
-This was the course that made the attacker's point of view clear to me. I learned how to classify assets and why encryption, hashing and access control protect them, how vulnerabilities are found and managed, and how threats like phishing, malware and injection work. I also learned that threat modeling is a good habit: it is cheaper to think about how something could be attacked before it is built than after it is breached.
+Classifying assets, and why encryption, hashing and access control protect them. How vulnerabilities are found and managed. How phishing, malware and injection work. The course ends with threat modeling, which means thinking about how something could be attacked before it's built. That's cheaper than fixing a breach later.

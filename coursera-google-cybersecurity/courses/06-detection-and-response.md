@@ -51,4 +51,6 @@ Four activities came from this course. The incident handler's journal is a portf
 | [Phishing Alert Ticket](../activities/phishing-alert-ticket/) | Judging a phishing alert and escalating it |
 
 ## What I learned
-I learned that detection is only useful if it leads to a clear next step. The lifecycle gave me a simple order to follow: prepare, detect, contain, then learn from it. I also learned how analysts work with packets, hashes, logs and SIEM queries to confirm whether an alert is real, and why careful documentation is part of the job and not an extra.
+Detection only helps when there is a next step, so the lifecycle (prepare, detect, contain, learn) is the order to follow. Analysts confirm an alert with packets, hashes, logs and SIEM queries, and they write everything down.
+
+In my journal I wrote that I used to think cybersecurity was mostly about preventing attacks, and that detecting and responding are just as important. Splunk was the tool I enjoyed most, and investigating suspicious files and alerts was the hardest part.

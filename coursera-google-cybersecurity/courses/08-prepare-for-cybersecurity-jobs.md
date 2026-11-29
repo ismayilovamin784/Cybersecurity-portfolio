@@ -36,4 +36,4 @@ AI can help analysts with tasks such as explaining complex frameworks, reviewing
 The course also includes tips for cover letters and technical interviews, and an introduction to Google AI Essentials.
 
 ## What I learned
-I learned that communication and judgment are as important as tools. Knowing when to escalate, how to explain a risk clearly and how to handle sensitive data responsibly are things employers look for. I also learned that AI is a useful assistant for an analyst, as long as I check its output.
+Communication and judgment matter next to the tools: when to escalate, how to explain a risk in plain words and how to handle sensitive data. AI can help an analyst, but its output has to be checked.

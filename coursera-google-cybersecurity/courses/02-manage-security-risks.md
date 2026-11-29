@@ -48,12 +48,9 @@ In short: get ready before a breach happens, sort systems by risk, choose and ap
 - **Incident response** means quickly identifying an attack, containing the damage and fixing the effects.
 
 ## What I learned
-In Course 2 I moved from basic ideas to how organizations manage risk. I learned the difference between a threat, a vulnerability and a risk, and how organizations use the NIST Cybersecurity Framework (identify, protect, detect, respond, recover) and the NIST Risk Management Framework to organize their security work. I also learned about access control (authentication and authorization), encryption, security audits and why security is a shared responsibility. Finally, I was introduced to SIEM tools (such as Splunk and Chronicle), SOAR, and playbooks that guide a team during incident response.
+A threat, a vulnerability and a risk are three different things, and organizations use the NIST Cybersecurity Framework (identify, protect, detect, respond, recover) and the NIST Risk Management Framework to organize their work. The course also covered access control, encryption, security audits and shared responsibility. SIEM tools, SOAR and playbooks came in at the end, as ways to handle incidents in an organized way.
 
 ## Hands-on activity
-In the hands-on activity I did a security audit for a fictional company, Botium Toys. I reviewed its assets and risks, completed a controls checklist and a compliance checklist (PCI DSS, GDPR and SOC), and wrote recommendations for the IT manager. This showed me how security controls connect to compliance rules and why access control, encryption and backups matter so much.
+I did a security audit for Botium Toys, a fictional company. I went through its assets and risks, filled in a controls checklist and a compliance checklist (PCI DSS, GDPR and SOC) and wrote recommendations for the IT manager.
 
 Full project: [Security Audit for Botium Toys](../activities/botium-toys-security-audit/)
-
-## What was difficult or interesting
-The NIST frameworks were the hardest at first because they have many steps and new terms. What interested me most was how SIEM tools and playbooks help analysts react to incidents in an organized way.

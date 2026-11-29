@@ -22,4 +22,4 @@ The last course is about the next step: turning the skills from the certificate 
 | Online presence | Build a personal brand and web presence |
 
 ## What I learned
-The main lesson was that a job search is a project, so it needs a plan, a way to track progress and regular practice. AI tools can make each step faster, but my skills and my own voice still have to come through.
+A job search is a project, so it needs a plan, a way to track progress and regular practice. AI tools can speed up each step, but the skills and the voice still have to be mine.

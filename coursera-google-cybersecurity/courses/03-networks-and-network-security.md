@@ -64,4 +64,4 @@ Five hands-on activities came from this course. The last one is a portfolio acti
 | ⭐ [Incident Report Analysis: NIST CSF](../activities/incident-report-analysis-nist-csf/) | Applying the five NIST CSF functions to an ICMP flood |
 
 ## What I learned
-This course connected the theory from the first two courses to real infrastructure. I learned how data moves across the TCP/IP layers, what firewalls, VPNs, proxies and security zones are for, and how common attacks such as DoS and IP spoofing work. The most useful idea for me was hardening: many attacks succeed because a system was left with default settings or unneeded services, so good basic configuration blocks a lot of them.
+The course moves from theory to real infrastructure: the TCP/IP layers, firewalls, VPNs, proxies, security zones, and attacks such as DoS and IP spoofing. One pattern worth remembering is that many attacks work because a system still has default settings or unneeded services. Basic hardening blocks a lot of them.

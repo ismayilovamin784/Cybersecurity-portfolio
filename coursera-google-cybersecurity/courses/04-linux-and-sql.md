@@ -64,4 +64,4 @@ Two portfolio activities (⭐) came from this course:
 | ⭐ [Apply Filters to SQL Queries](../activities/sql-filters/) | Filtering login attempts and employee data with `AND`, `OR`, `NOT` and `LIKE` |
 
 ## What I learned
-I learned to move around Linux without a graphical interface, read files, search them and manage permissions. I also learned to write SQL queries that filter data and combine tables. These two skills show up in many entry-level security tasks, such as checking logs, looking for a suspicious login or finding which devices a user owns.
+Linux without a graphical interface: moving around, reading and searching files and managing permissions. SQL: filtering data and combining tables. Both show up in entry-level work, such as checking logs, finding a suspicious login or finding which devices a user has.

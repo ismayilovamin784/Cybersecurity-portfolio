@@ -45,4 +45,4 @@ for ip in log_ips:
 A related portfolio project is planned: [Project 3: Log Analysis with Python](../../projects/03-log-analysis-python/).
 
 ## What I learned
-I learned the building blocks of Python and how they fit into real security work: reading a file, finding a pattern, making a decision and repeating it for every line. The most useful habit was debugging calmly, reading the error first instead of guessing.
+Python basics for security work: read a file, find a pattern, make a decision and repeat it for every line. For debugging, read the error message first.
