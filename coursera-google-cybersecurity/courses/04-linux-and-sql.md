@@ -21,7 +21,7 @@ An operating system sits between the hardware and the applications and manages m
 - Linux is popular in security because it is flexible, free and used on many servers.
 
 ## Working in Bash
-The most useful commands are collected in my [Linux commands](../../notes/linux-commands.md) note. They fall into a few groups:
+The commands are collected in the [Linux commands](../../notes/linux-commands.md) note. They fall into a few groups:
 
 | Group | Examples |
 |---|---|

@@ -6,7 +6,7 @@ Short notes for reviewing what I learn. I keep adding to them.
 
 | Note | What is inside |
 |---|---|
-| [Linux commands](linux-commands.md) | The commands I use most, plus how file permissions work |
+| [Linux commands](linux-commands.md) | Common commands, plus how file permissions work |
 | [Networking basics](networking-basics.md) | OSI model, TCP and UDP, ports, IP addresses, DNS, DHCP and NAT |
 | [Nmap cheat sheet](nmap-cheatsheet.md) | Common scan options and what port states mean |
 

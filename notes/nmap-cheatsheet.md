@@ -4,7 +4,7 @@
 
 Nmap scans a network to find devices, open ports and the services running on them.
 
-> **Only scan systems you own or have clear, written permission to scan.** Scanning other people's systems can be illegal. I plan to practice only in my own home lab and on training platforms.
+> **Only scan systems you own or have clear, written permission to scan.** Scanning other people's systems can be illegal. Practice only in your own lab or on training platforms.
 
 ## Common options
 
@@ -12,7 +12,7 @@ Nmap scans a network to find devices, open ports and the services running on the
 |---|---|
 | `nmap <target>` | Default scan of the 1000 most common ports |
 | `nmap -sn <network>` | Finds which hosts are up, without scanning ports |
-| `nmap -p 22,80,443 <target>` | Scans only the ports I list |
+| `nmap -p 22,80,443 <target>` | Scans only the listed ports |
 | `nmap -p- <target>` | Scans all 65535 ports |
 | `nmap -sV <target>` | Detects the version of each service |
 | `nmap -sC <target>` | Runs the default scripts |
@@ -31,7 +31,7 @@ Nmap scans a network to find devices, open ports and the services running on the
 
 Nmap also reports mixed states such as `open|filtered` when it cannot decide.
 
-## How I read a result
+## How to read a result
 
 1. Which ports are open? Each one is a possible way in.
 2. Which service and version is behind each port? Old versions often have known vulnerabilities.

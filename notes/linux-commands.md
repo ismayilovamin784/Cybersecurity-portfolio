@@ -33,7 +33,7 @@ Common commands in the Bash shell. I learned them in the Google Cybersecurity Ce
 | `touch <file>` | Creates an empty file |
 | `cp <from> <to>` | Copies a file |
 | `mv <from> <to>` | Moves or renames a file |
-| `rm <file>` | Deletes a file. There is no recycle bin, so I double-check first |
+| `rm <file>` | Deletes a file. There is no recycle bin, so check twice first |
 
 ## Users, permissions and help
 

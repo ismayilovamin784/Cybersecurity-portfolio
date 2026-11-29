@@ -20,7 +20,7 @@ Many security tasks are repetitive, such as checking logs, comparing lists of ad
 ## Writing effective code
 - **Functions** package a task so it can be reused. They take **parameters** and can send a result back with `return`.
 - **Modules and libraries** give ready-made code, so there is no need to write everything from scratch.
-- Readable code uses clear names and comments, because other people, and my future self, have to understand it.
+- Readable code uses clear names and comments, because other people have to understand it.
 
 ## Strings and lists
 - Strings and lists can be **indexed** and **sliced** to pick out parts of them.
