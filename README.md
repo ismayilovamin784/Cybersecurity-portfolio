@@ -66,7 +66,7 @@ Details: [certifications/](certifications/)
 
 The portfolio activities from the Google certificate. Each one is a short report with the original PDF.
 
-| Activity | What I did | |
+| Activity | What I did | Report |
 |---|---|---|
 | **Incident Handler's Journal** | Documented ransomware and phishing incidents and learned Suricata and Splunk | [Read](coursera-google-cybersecurity/activities/incident-handlers-journal/) |
 | **Incident Report Analysis** | Applied the five NIST CSF functions to an ICMP flood attack | [Read](coursera-google-cybersecurity/activities/incident-report-analysis-nist-csf/) |
@@ -75,7 +75,7 @@ The portfolio activities from the Google certificate. Each one is a short report
 | **Apply Filters to SQL Queries** | Filtered login and employee data with AND, OR, NOT and LIKE | [Read](coursera-google-cybersecurity/activities/sql-filters/) |
 | **Professional Statement** | Wrote down my strengths, values and goals | [Read](coursera-google-cybersecurity/activities/professional-statement/) |
 
-All 20 activities (security audit, network traffic, risk register, threat modeling, Pyramid of Pain and more): [see the full list](coursera-google-cybersecurity/activities/). Company scenarios in them are fictional and used for practice.
+All 20 activities (security audit, network traffic, risk register, threat modeling, Pyramid of Pain and more): [see the other 14 activities](coursera-google-cybersecurity/activities/#-other-hands-on-activities). Company scenarios in them are fictional and used for practice.
 
 ## 🚧 Currently working on
 
