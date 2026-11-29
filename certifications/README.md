@@ -30,7 +30,7 @@
 <a href="opswat-cip-certificate.pdf"><img src="opswat-cip-certificate.png" alt="OPSWAT Academy certificate: Introduction to Critical Infrastructure Protection" width="520"></a>
 </p>
 
-| | |
+| Item | Details |
 |---|---|
 | **Issuer** | OPSWAT Academy |
 | **Issued** | 16.09.2026 |
@@ -50,7 +50,7 @@
 
 ## ✅ Google Cybersecurity Certificate
 
-| | |
+| Item | Details |
 |---|---|
 | **Issuer** | Google, on Coursera |
 | **Completed** | 24.11.2026 |

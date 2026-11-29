@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Examine a USB drive found in a parking lot and think about how an attacker could use what is on it |
 | **Scenario** | The drive belongs to an employee named Jorge, who works at a hospital |

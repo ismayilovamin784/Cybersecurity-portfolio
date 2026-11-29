@@ -2,7 +2,7 @@
 
 [← Back to certificate overview](../README.md) · [Portfolio](../../README.md)
 
-| | |
+| Item | Details |
 |---|---|
 | **Status** | ✅ Completed |
 | **Focus** | Escalating incidents, communicating, working ethically and using AI in security work |

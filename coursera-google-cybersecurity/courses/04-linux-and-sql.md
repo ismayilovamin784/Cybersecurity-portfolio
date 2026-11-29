@@ -2,7 +2,7 @@
 
 [← Back to certificate overview](../README.md) · [Portfolio](../../README.md)
 
-| | |
+| Item | Details |
 |---|---|
 | **Status** | ✅ Completed |
 | **Focus** | Using Linux in the Bash shell and querying databases with SQL |

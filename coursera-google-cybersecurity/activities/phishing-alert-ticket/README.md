@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Evaluate a phishing alert, decide if it is real and update the ticket |
 | **Ticket ID** | A-2703 |

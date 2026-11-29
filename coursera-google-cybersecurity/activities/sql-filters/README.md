@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Use SQL filters to investigate suspicious logins and find employee machines that need updates |
 | **Tables** | `log_in_attempts` and `employees` |

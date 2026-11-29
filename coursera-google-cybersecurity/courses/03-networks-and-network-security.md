@@ -2,7 +2,7 @@
 
 [← Back to certificate overview](../README.md) · [Portfolio](../../README.md)
 
-| | |
+| Item | Details |
 |---|---|
 | **Status** | ✅ Completed |
 | **Focus** | How networks work, how they get attacked and how to harden them |

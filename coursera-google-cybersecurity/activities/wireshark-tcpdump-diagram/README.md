@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Compare two packet sniffers, Wireshark and tcpdump, in a Venn-style diagram |
 | **Format** | One page: what is special about each tool, and what they share |

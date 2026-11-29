@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Role** | Entry-level security analyst (training scenario) |
 | **Company** | Botium Toys, a fictional toy company |

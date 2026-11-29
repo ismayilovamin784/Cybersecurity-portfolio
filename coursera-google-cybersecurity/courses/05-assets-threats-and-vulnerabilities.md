@@ -2,7 +2,7 @@
 
 [← Back to certificate overview](../README.md) · [Portfolio](../../README.md)
 
-| | |
+| Item | Details |
 |---|---|
 | **Status** | ✅ Completed |
 | **Focus** | Protecting assets, finding weaknesses and thinking like an attacker |

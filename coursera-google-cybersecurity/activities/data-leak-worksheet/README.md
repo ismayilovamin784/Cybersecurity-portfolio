@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Find which security control failed in a data leak and recommend fixes |
 | **Control** | Least privilege (NIST SP 800-53, control AC-6) |
@@ -35,7 +35,7 @@ Later, during a video call, a sales representative wanted to share a link to the
 
 ## 🔎 Analysis
 
-| | |
+| Item | Details |
 |---|---|
 | **Control** | Least privilege |
 | **Issues** | The manager forgot to unshare the folder after the meeting, so the sales rep still had access. During the call, the rep sent the link to the whole folder instead of the marketing materials. The partner received internal documents and posted them publicly |

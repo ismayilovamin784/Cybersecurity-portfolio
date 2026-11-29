@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Choose hardening methods that would stop a data breach from happening again, and explain why |
 | **Weaknesses found** | No firewall rules, shared passwords and a default admin password |

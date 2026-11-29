@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Investigate a suspicious file with VirusTotal and place its indicators of compromise (IoCs) on the Pyramid of Pain |
 | **File** | `bfsvc.exe` |

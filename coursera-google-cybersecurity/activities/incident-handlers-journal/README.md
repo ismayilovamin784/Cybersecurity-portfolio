@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Keep a journal of incidents and tools, using the 5 W's (who, what, when, where, why) |
 | **Entries** | 4: two incident entries and two tool entries |

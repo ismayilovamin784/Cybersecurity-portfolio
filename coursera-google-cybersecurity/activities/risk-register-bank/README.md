@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Score and rank the risks to a bank's funds, so the most urgent ones are handled first |
 | **Method** | Priority = likelihood × severity, each scored from 1 to 3 |

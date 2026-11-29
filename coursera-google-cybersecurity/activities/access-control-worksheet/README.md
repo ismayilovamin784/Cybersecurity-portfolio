@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Investigate a suspicious payroll change, find the access control problems behind it and recommend fixes |
 | **Topics** | Authorization, authentication, least privilege and accountability |

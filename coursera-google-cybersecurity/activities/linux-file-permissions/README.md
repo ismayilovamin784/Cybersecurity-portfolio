@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Check and fix file and directory permissions so that each one matches the access it should have |
 | **Scenario** | A research team needs the permissions in its project directory to follow the organization's rules |

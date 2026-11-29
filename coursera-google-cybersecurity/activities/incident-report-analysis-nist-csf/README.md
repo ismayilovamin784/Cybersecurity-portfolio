@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Use the five functions of the NIST Cybersecurity Framework (CSF) to analyze a security incident |
 | **Scenario** | A company providing web design, graphic design and social media marketing services to small businesses |

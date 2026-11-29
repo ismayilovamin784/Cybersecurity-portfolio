@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Apply the PASTA threat modeling framework (Process for Attack Simulation and Threat Analysis) to a sneaker marketplace app |
 | **Scenario** | A sneaker company's app where buyers and sellers trade and pay |

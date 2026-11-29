@@ -2,7 +2,7 @@
 
 [← Back to certificate overview](../README.md) · [Portfolio](../../README.md)
 
-| | |
+| Item | Details |
 |---|---|
 | **Status** | ✅ Completed |
 | **Focus** | What cybersecurity is, the main threats and the basic security ideas |

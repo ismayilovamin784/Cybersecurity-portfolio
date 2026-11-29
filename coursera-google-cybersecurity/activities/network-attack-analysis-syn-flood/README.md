@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Identify the type of attack behind a website connection error and explain how it breaks the website |
 | **Evidence** | Network logs showing the web server overloaded with SYN requests |

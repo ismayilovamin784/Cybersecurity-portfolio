@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Identify the network protocol involved, document the incident and recommend one fix |
 | **Tool** | `tcpdump` capture in a sandbox |

@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Find out why a website could not be reached, using a DNS and ICMP traffic log |
 | **Tool** | `tcpdump` capture |

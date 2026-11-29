@@ -42,7 +42,7 @@ Since then I've been learning step by step, from courses, hands-on labs and prac
 
 ## ⚡ At a glance
 
-| | |
+| Item | Details |
 |---|---|
 | **Completed** | Google Cybersecurity Certificate (9 courses) · OPSWAT Introduction to Critical Infrastructure Protection |
 | **Hands-on work** | 20 documented activities, each with its PDF |

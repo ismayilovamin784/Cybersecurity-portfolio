@@ -20,7 +20,7 @@
 
 ## 📌 Overview
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | List the devices on a home network and classify how sensitive each one is |
 | **Course topic** | Asset classification |

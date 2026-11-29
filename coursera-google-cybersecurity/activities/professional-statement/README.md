@@ -24,7 +24,7 @@
 
 ## 📌 About this activity
 
-| | |
+| Item | Details |
 |---|---|
 | **Goal** | Write a short statement that tells employers and universities who I am and what I care about |
 | **Steps** | List strengths, list values, answer three clarifying questions, then write the statement |
