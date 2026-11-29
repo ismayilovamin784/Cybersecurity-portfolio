@@ -10,6 +10,14 @@
 <a href="https://www.linkedin.com/in/amin-ismay%C4%B1lov-8bb154441/"><img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect: LinkedIn"></a>
 </p>
 
+<p align="center">
+<a href="#-why-cybersecurity">Why</a> ·
+<a href="#-certificates">Certificates</a> ·
+<a href="#-best-work">Best work</a> ·
+<a href="#-currently-working-on">In progress</a> ·
+<a href="#-contact">Contact</a>
+</p>
+
 ---
 
 ## 🧑‍💻 Professional statement
@@ -36,11 +44,10 @@ Since then I've been learning step by step, from courses, hands-on labs and prac
 
 | | |
 |---|---|
-| **Certificates** | 2 completed, 4 planned |
-| **Learning platforms** | TryHackMe, Coursera, OPSWAT Academy |
-| **Projects** | 3 planned (see below) |
-| **Write-ups** | Coming soon |
-| **Goal** | Study cybersecurity abroad |
+| **Completed** | Google Cybersecurity Certificate (9 courses) · OPSWAT Introduction to Critical Infrastructure Protection |
+| **Hands-on work** | 20 documented activities, each with its PDF |
+| **Learning platforms** | Coursera, TryHackMe, OPSWAT Academy |
+| **Goal** | Study cybersecurity at a university abroad |
 
 ## 🏅 Certificates
 
@@ -55,50 +62,29 @@ Since then I've been learning step by step, from courses, hands-on labs and prac
 
 Details: [certifications/](certifications/)
 
-## 🛠️ Projects
+## ⭐ Best work
 
-| # | Project | What it shows | Status |
-|---|---|---|---|
-| 1 | [Home Lab](projects/01-home-lab/) | Virtualization, Linux, network setup | 📅 Planned |
-| 2 | [Network Traffic Analysis](projects/02-network-traffic-analysis/) | Wireshark, protocols, analysis | 📅 Planned |
-| 3 | [Log Analysis with Python](projects/03-log-analysis-python/) | Python, detecting suspicious logins | 📅 Planned |
+The portfolio activities from the Google certificate. Each one is a short report with the original PDF.
 
-## 🎯 Coursera activities
+| Activity | What I did | |
+|---|---|---|
+| **Incident Handler's Journal** | Documented ransomware and phishing incidents and learned Suricata and Splunk | [Read](coursera-google-cybersecurity/activities/incident-handlers-journal/) |
+| **Incident Report Analysis** | Applied the five NIST CSF functions to an ICMP flood attack | [Read](coursera-google-cybersecurity/activities/incident-report-analysis-nist-csf/) |
+| **Vulnerability Assessment Report** | Ranked threats to a public database server and planned fixes | [Read](coursera-google-cybersecurity/activities/vulnerability-assessment-report/) |
+| **File Permissions in Linux** | Read permission strings and fixed them with `chmod` | [Read](coursera-google-cybersecurity/activities/linux-file-permissions/) |
+| **Apply Filters to SQL Queries** | Filtered login and employee data with AND, OR, NOT and LIKE | [Read](coursera-google-cybersecurity/activities/sql-filters/) |
+| **Professional Statement** | Wrote down my strengths, values and goals | [Read](coursera-google-cybersecurity/activities/professional-statement/) |
 
-Hands-on activities from the Google Cybersecurity Certificate. ⭐ marks the course's portfolio activities. Company scenarios are fictional and used for practice. More details: [coursera-google-cybersecurity/](coursera-google-cybersecurity/)
+All 20 activities (security audit, network traffic, risk register, threat modeling, Pyramid of Pain and more): [see the full list](coursera-google-cybersecurity/activities/). Company scenarios in them are fictional and used for practice.
 
-| # | Activity | What it shows | Course | Type |
-|---|---|---|---|---|
-| 1 | [Professional Statement](coursera-google-cybersecurity/activities/professional-statement/) | Strengths, values and a short personal statement | Course 1 | ⭐ Portfolio activity |
-| 2 | [Security Audit: Botium Toys](coursera-google-cybersecurity/activities/botium-toys-security-audit/) | Risk assessment, controls and compliance checklist | Course 2 | Hands-on activity |
-| 3 | [Cybersecurity Incident Report: SYN Flood](coursera-google-cybersecurity/activities/network-attack-analysis-syn-flood/) | Identifying a DoS attack and how the TCP handshake is abused | Course 3 | Hands-on activity |
-| 4 | [Network Traffic Analysis: DNS and ICMP](coursera-google-cybersecurity/activities/network-traffic-analysis-dns-icmp/) | Reading a tcpdump log to find why a site is unreachable | Course 3 | Hands-on activity |
-| 5 | [Security Incident Report: Brute Force and Malware](coursera-google-cybersecurity/activities/security-incident-report-brute-force/) | Documenting an incident from a packet capture, with a 2FA fix | Course 3 | Hands-on activity |
-| 6 | [Security Risk Assessment: Network Hardening](coursera-google-cybersecurity/activities/security-risk-assessment-hardening/) | Choosing firewall, password and MFA hardening measures | Course 3 | Hands-on activity |
-| 7 | [Incident Report Analysis: NIST CSF](coursera-google-cybersecurity/activities/incident-report-analysis-nist-csf/) | Applying the five NIST CSF functions to an ICMP flood | Course 3 | ⭐ Portfolio activity |
-| 8 | [File Permissions in Linux](coursera-google-cybersecurity/activities/linux-file-permissions/) | Reading permission strings and fixing them with `chmod` | Course 4 | ⭐ Portfolio activity |
-| 9 | [Apply Filters to SQL Queries](coursera-google-cybersecurity/activities/sql-filters/) | Filtering login and employee data with AND, OR, NOT and LIKE | Course 4 | ⭐ Portfolio activity |
-| 10 | [Home Asset Inventory](coursera-google-cybersecurity/activities/home-asset-inventory/) | Classifying devices on a home network by sensitivity | Course 5 | Hands-on activity |
-| 11 | [Risk Register: Bank](coursera-google-cybersecurity/activities/risk-register-bank/) | Scoring and ranking risks by likelihood and severity | Course 5 | Hands-on activity |
-| 12 | [Data Leak Worksheet: Least Privilege](coursera-google-cybersecurity/activities/data-leak-worksheet/) | Finding a failed control in a data leak (NIST AC-6) | Course 5 | Hands-on activity |
-| 13 | [Access Control Worksheet](coursera-google-cybersecurity/activities/access-control-worksheet/) | Investigating a suspicious payroll change and fixing access | Course 5 | Hands-on activity |
-| 14 | [Vulnerability Assessment Report](coursera-google-cybersecurity/activities/vulnerability-assessment-report/) | Ranking threats to a public database server and planning fixes | Course 5 | ⭐ Portfolio activity |
-| 15 | [Parking Lot USB Exercise](coursera-google-cybersecurity/activities/parking-lot-usb-exercise/) | Thinking like an attacker about a found USB drive | Course 5 | Hands-on activity |
-| 16 | [PASTA Threat Model](coursera-google-cybersecurity/activities/pasta-threat-model/) | Applying the seven PASTA stages to a marketplace app | Course 5 | Hands-on activity |
-| 17 | [Incident Handler's Journal](coursera-google-cybersecurity/activities/incident-handlers-journal/) | Keeping a journal of incidents and tools with the 5 W's | Course 6 | ⭐ Portfolio activity |
-| 18 | [Wireshark vs tcpdump](coursera-google-cybersecurity/activities/wireshark-tcpdump-diagram/) | Comparing two packet sniffers in a diagram | Course 6 | Hands-on activity |
-| 19 | [Pyramid of Pain](coursera-google-cybersecurity/activities/pyramid-of-pain/) | Checking a file on VirusTotal and ranking its indicators | Course 6 | Hands-on activity |
-| 20 | [Phishing Alert Ticket](coursera-google-cybersecurity/activities/phishing-alert-ticket/) | Judging a phishing alert and escalating it | Course 6 | Hands-on activity |
+## 🚧 Currently working on
 
-## 📝 Lab write-ups
+These are planned, not done yet. I would rather list them honestly than show empty pages.
 
-| Date | Lab | Platform | Skills |
-|---|---|---|---|
-| - | *First write-up coming soon* | TryHackMe | - |
-
-More: [writeups/](writeups/) · [tryhackme/](tryhackme/)
-
-> I do not publish flags, passwords or answers. My write-ups explain the approach, the reasoning and the defensive lessons.
+- [ ] TryHackMe Pre Security (SEC0), Cyber Security 101 (SEC1) and Security Analyst Level 1 (SAL1)
+- [ ] First lab write-up, covering approach, reasoning and defensive lessons, never flags or answers ([writeups/](writeups/))
+- [ ] Three projects: [Home Lab](projects/01-home-lab/), [Network Traffic Analysis](projects/02-network-traffic-analysis/) and [Log Analysis with Python](projects/03-log-analysis-python/)
+- [ ] CompTIA Security+
 
 ## 📚 Study notes
 
@@ -111,24 +97,10 @@ More: [writeups/](writeups/) · [tryhackme/](tryhackme/)
 - **Covered in my courses:** security risk management · Linux and SQL basics · Python basics · networking fundamentals · critical infrastructure protection basics
 - **Tools:** Git and GitHub · learning Nmap and Wireshark
 
-## 🗓️ Weekly log
-
-Milestones and short notes on what I learn: [weekly-log/](weekly-log/)
-
-## 🗺️ Roadmap
-
-- [x] OPSWAT: Introduction to Critical Infrastructure Protection
-- [x] Google Cybersecurity Certificate (Coursera)
-- [ ] Pass TryHackMe Pre Security (SEC0)
-- [ ] Pass TryHackMe Cyber Security 101 (SEC1)
-- [ ] Pass TryHackMe Security Analyst Level 1 (SAL1)
-- [ ] Publish 5+ write-ups
-- [ ] Finish 3 documented projects
-- [ ] Pass CompTIA Security+
-
 ## 📫 Contact
 
 - 📧 Email: [ismayilovamin784@gmail.com](mailto:ismayilovamin784@gmail.com)
 - 💼 LinkedIn: [Amin Ismayilov](https://www.linkedin.com/in/amin-ismay%C4%B1lov-8bb154441/)
 - 🧪 TryHackMe: [ismayilovamin784](https://tryhackme.com/p/ismayilovamin784)
+- 🗓️ Weekly log: [weekly-log/](weekly-log/)
 - 🐙 GitHub: [ismayilovamin784](https://github.com/ismayilovamin784)
