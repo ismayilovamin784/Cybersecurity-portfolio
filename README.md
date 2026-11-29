@@ -75,7 +75,7 @@ The portfolio activities from the Google certificate. Each one is a short report
 | **Apply Filters to SQL Queries** | Filtered login and employee data with AND, OR, NOT and LIKE | [Read](coursera-google-cybersecurity/activities/sql-filters/) |
 | **Professional Statement** | Wrote down my strengths, values and goals | [Read](coursera-google-cybersecurity/activities/professional-statement/) |
 
-All 20 activities (security audit, network traffic, risk register, threat modeling, Pyramid of Pain and more): [see the other 14 activities](coursera-google-cybersecurity/activities/#-other-hands-on-activities). Company scenarios in them are fictional and used for practice.
+There are 14 more hands-on activities (security audit, network traffic, risk register, threat modeling, Pyramid of Pain and others): [see all of them](coursera-google-cybersecurity/activities/#-other-hands-on-activities). Company scenarios in them are fictional and used for practice.
 
 ## 🚧 Currently working on
 
