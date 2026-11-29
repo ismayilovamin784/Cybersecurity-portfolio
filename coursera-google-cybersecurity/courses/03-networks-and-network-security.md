@@ -1,6 +1,6 @@
 # Course 3: Connect and Protect: Networks and Network Security
 
-[← Back to certificate overview](../README.md)
+[← Back to certificate overview](../README.md) · [Portfolio](../../README.md)
 
 | | |
 |---|---|

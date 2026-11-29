@@ -1,5 +1,7 @@
 # Weekly Log
 
+[← Back to portfolio](../README.md)
+
 A short record of what I finish and learn. I add new entries as I go.
 
 | Date | What happened |

@@ -1,5 +1,7 @@
 # Project 3: Log Analysis with Python
 
+[← Back to projects](../README.md) · [Portfolio](../../README.md)
+
 **Status:** 📅 Planned (starter script included)
 
 ## Goal

@@ -1,5 +1,7 @@
 # Nmap Cheat Sheet
 
+[← Back to study notes](README.md) · [Portfolio](../README.md)
+
 Nmap scans a network to find devices, open ports and the services running on them.
 
 > **Only scan systems you own or have clear, written permission to scan.** Scanning other people's systems can be illegal. I plan to practice only in my own home lab and on training platforms.

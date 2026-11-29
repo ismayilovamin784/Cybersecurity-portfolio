@@ -1,6 +1,6 @@
 # Course 6: Sound the Alarm: Detection and Response
 
-[← Back to certificate overview](../README.md)
+[← Back to certificate overview](../README.md) · [Portfolio](../../README.md)
 
 | | |
 |---|---|

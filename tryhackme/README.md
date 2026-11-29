@@ -1,5 +1,7 @@
 # TryHackMe
 
+[← Back to portfolio](../README.md)
+
 **Profile:** [ismayilovamin784](https://tryhackme.com/p/ismayilovamin784)
 
 ## Certification plan

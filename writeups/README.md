@@ -1,5 +1,7 @@
 # Write-ups
 
+[← Back to portfolio](../README.md)
+
 | Date | Title | Platform | Difficulty | Skills |
 |---|---|---|---|---|
 | - | *First write-up coming soon* | TryHackMe | Easy | - |

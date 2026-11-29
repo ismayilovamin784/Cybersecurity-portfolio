@@ -1,5 +1,7 @@
 # Project 1: Home Lab
 
+[← Back to projects](../README.md) · [Portfolio](../../README.md)
+
 **Status:** 📅 Planned
 
 ## Goal

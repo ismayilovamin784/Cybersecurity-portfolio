@@ -1,5 +1,7 @@
 # Networking Basics
 
+[← Back to study notes](README.md) · [Portfolio](../README.md)
+
 A quick reference for the networking ideas that come up most. More detail is in [Course 3](../coursera-google-cybersecurity/courses/03-networks-and-network-security.md).
 
 ## The OSI model

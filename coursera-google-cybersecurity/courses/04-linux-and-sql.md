@@ -1,6 +1,6 @@
 # Course 4: Tools of the Trade: Linux and SQL
 
-[← Back to certificate overview](../README.md)
+[← Back to certificate overview](../README.md) · [Portfolio](../../README.md)
 
 | | |
 |---|---|

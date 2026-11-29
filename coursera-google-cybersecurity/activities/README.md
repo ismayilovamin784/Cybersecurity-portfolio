@@ -1,5 +1,7 @@
 # Hands-on activities
 
+[← Back to certificate notes](../README.md) · [Portfolio](../../README.md)
+
 All 20 activities from the Google Cybersecurity Certificate are completed and documented, each with its PDF. Company scenarios, such as Botium Toys, are fictional and used for practice. The numbers show the order of the courses.
 
 ## ⭐ Portfolio activities

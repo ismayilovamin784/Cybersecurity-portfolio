@@ -1,6 +1,6 @@
 # Course 7: Automate Cybersecurity Tasks with Python
 
-[← Back to certificate overview](../README.md)
+[← Back to certificate overview](../README.md) · [Portfolio](../../README.md)
 
 | | |
 |---|---|

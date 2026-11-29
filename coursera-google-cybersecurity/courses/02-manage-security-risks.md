@@ -1,6 +1,6 @@
 # Course 2: Play It Safe: Manage Security Risks
 
-[← Back to certificate overview](../README.md)
+[← Back to certificate overview](../README.md) · [Portfolio](../../README.md)
 
 | | |
 |---|---|

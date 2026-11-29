@@ -8,7 +8,7 @@
 <img src="https://img.shields.io/badge/TYPE-HANDS--ON_ACTIVITY-555555?style=for-the-badge" alt="Type: Hands-on activity">
 </p>
 
-[← Back to all activities](../README.md)
+[← Back to all activities](../README.md) · [Portfolio](../../../README.md)
 
 ---
 

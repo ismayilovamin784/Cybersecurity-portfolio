@@ -1,5 +1,7 @@
 # Projects
 
+[← Back to portfolio](../README.md)
+
 | # | Project | Status |
 |---|---|---|
 | 1 | [Home Lab](01-home-lab/) | 📅 Planned |

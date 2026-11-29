@@ -1,6 +1,6 @@
 # Course 8: Put It to Work: Prepare for Cybersecurity Jobs
 
-[← Back to certificate overview](../README.md)
+[← Back to certificate overview](../README.md) · [Portfolio](../../README.md)
 
 | | |
 |---|---|

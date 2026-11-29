@@ -1,5 +1,7 @@
 # Project 2: Network Traffic Analysis
 
+[← Back to projects](../README.md) · [Portfolio](../../README.md)
+
 **Status:** 📅 Planned
 
 ## Goal

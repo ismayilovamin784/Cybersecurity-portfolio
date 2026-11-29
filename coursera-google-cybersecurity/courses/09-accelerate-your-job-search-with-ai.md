@@ -1,6 +1,6 @@
 # Course 9: Accelerate Your Job Search with AI
 
-[← Back to certificate overview](../README.md)
+[← Back to certificate overview](../README.md) · [Portfolio](../../README.md)
 
 | | |
 |---|---|

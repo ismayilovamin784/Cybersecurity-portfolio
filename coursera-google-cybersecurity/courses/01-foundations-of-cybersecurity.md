@@ -1,6 +1,6 @@
 # Course 1: Foundations of Cybersecurity
 
-[← Back to certificate overview](../README.md)
+[← Back to certificate overview](../README.md) · [Portfolio](../../README.md)
 
 | | |
 |---|---|
