@@ -13,14 +13,14 @@
 Security is about protecting networks, devices, people and data from unauthorized access and misuse. Everything starts with understanding **assets** (what has value), **threats** (what could harm them) and who the **threat actors** are (hackers, hacktivists, insiders).
 
 ## The CIA triad
-| Principle | In my words |
+| Principle | What it means |
 |---|---|
 | Confidentiality | Only the right people can see the data |
 | Integrity | The data is correct and has not been tampered with |
 | Availability | Authorized people can reach the data when they need it |
 
 ## Common attacks and tactics
-| Attack | In my words |
+| Attack | What it means |
 |---|---|
 | Phishing | Tricking people by message or email into giving data or running malware |
 | Spear phishing | Phishing aimed at a specific person or group, pretending to be someone they trust |

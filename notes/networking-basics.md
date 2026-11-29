@@ -1,6 +1,6 @@
 # Networking Basics
 
-A quick reference for the networking ideas I use most. More detail is in [Course 3](../coursera-google-cybersecurity/courses/03-networks-and-network-security.md).
+A quick reference for the networking ideas that come up most. More detail is in [Course 3](../coursera-google-cybersecurity/courses/03-networks-and-network-security.md).
 
 ## The OSI model
 
@@ -16,7 +16,7 @@ Seven layers, from the top (what the user sees) to the bottom (the cable):
 | 2 | Data Link | MAC addresses, switches |
 | 1 | Physical | Cables, Wi-Fi signals |
 
-In practice the four-layer **TCP/IP model** is what real networks use. I mostly use the OSI model to describe where a problem is.
+In practice the four-layer **TCP/IP model** is what real networks use. The OSI model is mostly used to describe where a problem is.
 
 ## TCP and UDP
 

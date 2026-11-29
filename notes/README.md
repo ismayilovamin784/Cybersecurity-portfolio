@@ -1,6 +1,6 @@
 # Study Notes
 
-Short notes in my own words. I use them to review what I learn and I keep adding to them.
+Short notes for reviewing what I learn. I keep adding to them.
 
 | Note | What is inside |
 |---|---|

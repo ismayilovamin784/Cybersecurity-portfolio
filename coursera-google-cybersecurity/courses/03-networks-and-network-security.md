@@ -13,7 +13,7 @@
 To protect a network, you first need to know how data travels through it. This course starts with network design, moves to the devices and protocols that keep traffic flowing, then looks at the attacks that target them and finishes with ways to make systems harder to break.
 
 ## Network architecture
-Data moves through layers, and each layer has its own job. The **TCP/IP model** has four layers and is the one used in practice. The **OSI model** has seven layers and is mostly used to describe where a problem happens. My short reference is in [networking basics](../../notes/networking-basics.md).
+Data moves through layers, and each layer has its own job. The **TCP/IP model** has four layers and is the one used in practice. The **OSI model** has seven layers and is mostly used to describe where a problem happens. A short reference is in [networking basics](../../notes/networking-basics.md).
 
 | TCP/IP layer | What it does | Examples |
 |---|---|---|
@@ -26,7 +26,7 @@ Data moves through layers, and each layer has its own job. The **TCP/IP model** 
 - **Cloud networks** and **software-defined networks** move much of the network from physical hardware into software that can be configured and scaled quickly.
 
 ## Network operations
-| Tool or idea | In my words |
+| Tool or idea | What it means |
 |---|---|
 | Firewall | Allows or blocks traffic based on rules. A stateful firewall also remembers active connections |
 | VPN | Creates an encrypted tunnel over a public network. WireGuard and IPSec are two common VPN protocols |

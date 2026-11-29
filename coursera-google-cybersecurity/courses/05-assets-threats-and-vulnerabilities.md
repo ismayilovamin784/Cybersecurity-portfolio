@@ -19,7 +19,7 @@ This course goes deeper into the ideas from Courses 1 and 2. It asks three quest
 - Cloud services made asset security harder, because data now lives outside the company's own buildings.
 
 ## Protecting assets
-| Topic | In my words |
+| Topic | What it means |
 |---|---|
 | Security controls | Safeguards that reduce risk. They can be administrative, technical or physical |
 | Data lifecycle | Data is collected, stored, used, archived and finally destroyed. Each stage needs protection |

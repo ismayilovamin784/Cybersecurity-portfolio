@@ -1,6 +1,6 @@
 # Linux Commands
 
-The commands I reach for most often in the Bash shell. I learned them in the Google Cybersecurity Certificate (see [Course 4](../coursera-google-cybersecurity/courses/04-linux-and-sql.md)).
+Common commands in the Bash shell. I learned them in the Google Cybersecurity Certificate (see [Course 4](../coursera-google-cybersecurity/courses/04-linux-and-sql.md)).
 
 ## Moving around and looking at files
 

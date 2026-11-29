@@ -30,7 +30,7 @@ The worksheet follows the seven stages of PASTA. The PDF also includes a sample 
 
 ## 🧩 The seven stages
 
-| Stage | My notes |
+| Stage | Notes |
 |---|---|
 | **I. Define business and security objectives** | The app must handle payments between buyers and sellers. Users' personal information and passwords must stay private. The company must follow payment and privacy laws to avoid legal trouble |
 | **II. Define the technical scope** | Technologies used: API, public key infrastructure (PKI), SHA-256 and SQL. I would check SQL first, because the whole app runs on the database: listings, user accounts and purchases are stored there. If someone breaks into it, they get everything at once |
