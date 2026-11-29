@@ -49,4 +49,4 @@ The certificate states that graduates are competent in beginner-level Python, Li
 
 ---
 
-<sub>These notes summarize the public course syllabi. Notes for courses 3 to 9 were drafted with help from Claude (an AI assistant) and are being reviewed by me. I do not publish quiz answers or copy course materials. The "Official page" links point to the public course descriptions on Coursera.</sub>
+<sub>These notes summarize the public course syllabi. I do not publish quiz answers or copy course materials. The "Official page" links point to the public course descriptions on Coursera.</sub>
