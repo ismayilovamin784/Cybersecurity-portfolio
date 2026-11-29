@@ -64,11 +64,11 @@ Details: [certifications/](certifications/)
 
 ## ⭐ Best work
 
-The portfolio activities from the Google certificate. Each one is a short report with the original PDF.
+The portfolio activities from the Google certificate. Each one is a short report with its PDF.
 
 | Activity | What I did | Report |
 |---|---|---|
-| **Incident Handler's Journal** | Documented ransomware and phishing incidents and learned Suricata and Splunk | [Read](coursera-google-cybersecurity/activities/incident-handlers-journal/) |
+| **Incident Handler's Journal** | Journal entries on a ransomware and a phishing incident, plus notes on Suricata and Splunk | [Read](coursera-google-cybersecurity/activities/incident-handlers-journal/) |
 | **Incident Report Analysis** | Applied the five NIST CSF functions to an ICMP flood attack | [Read](coursera-google-cybersecurity/activities/incident-report-analysis-nist-csf/) |
 | **Vulnerability Assessment Report** | Ranked threats to a public database server and planned fixes | [Read](coursera-google-cybersecurity/activities/vulnerability-assessment-report/) |
 | **File Permissions in Linux** | Read permission strings and fixed them with `chmod` | [Read](coursera-google-cybersecurity/activities/linux-file-permissions/) |
