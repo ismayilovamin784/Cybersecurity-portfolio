@@ -34,7 +34,7 @@
 ## 💪 Strengths
 
 1. **Curiosity.** When I find something interesting, I keep digging until I understand how it works. That's how I got into cybersecurity in the first place.
-2. **Persistence.** I finished all nine courses of the Google Cybersecurity Certificate and earned my OPSWAT certificate, and I did it by learning a little at a time instead of rushing.
+2. **Persistence.** I finished all nine courses of the Google Cybersecurity Certificate and earned my OPSWAT certificate, and I did it by studying at least 4 days a week, even when networking did not click at first.
 3. **Empathy for victims.** I've been on the receiving end of a hack, and I've seen it happen to my mom. I know security problems aren't just technical, they hit real people.
 
 ## 🧭 Values
@@ -45,7 +45,7 @@
 ## ❓ Clarifying questions
 
 **What most interests me about the field of cybersecurity?**
-I'm fascinated by how an attack really works, step by step, and what would have stopped it. Social engineering stands out to me, because it shows that attackers often trick people instead of breaking technology.
+I'm fascinated by how an attack really works, step by step, and what would have stopped it.
 
 **Who is the audience for my professional statement?**
 Right now, university admissions committees, since this portfolio is part of my application. In the future, cybersecurity recruiters and employers.

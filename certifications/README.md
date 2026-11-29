@@ -42,7 +42,7 @@
 
 **What the course covers:** an introduction, the fundamentals of critical infrastructure protection, the main critical infrastructure sectors, and why cybersecurity matters for them. It also looks at how countries and regions define and protect their critical infrastructure.
 
-**What I learned:** Critical infrastructure means the systems a country depends on every day, such as energy and water. I learned why these systems need special protection and how they depend on each other, so one successful attack can spread to other services. It was a short course, but it was my first step into this side of security. It showed me that cybersecurity protects more than data. It also protects services that people rely on.
+**What I learned:** Critical infrastructure means the systems a country depends on every day, such as energy and water. I learned why these systems need special protection and how they depend on each other, so one successful attack can spread to other services. It was a short course, and it was my first look at the protection of services that people rely on, not only data.
 
 <sub>The PDF is made from a screenshot of my certificate. The online link above is the official proof.</sub>
 
