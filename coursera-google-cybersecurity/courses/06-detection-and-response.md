@@ -40,5 +40,15 @@ A **packet sniffer** captures network traffic so it can be read and filtered. **
 
 **Logs** record events in a system. An IDS **signature** describes what bad traffic looks like and usually has three parts: an action, a header (protocol, addresses and ports) and options that say what to match. Basic rules are readable once you know that structure. In a SIEM, an analyst writes queries to find the events linked to an alert.
 
+## Activities in this course
+Four activities came from this course. The incident handler's journal is a portfolio activity (⭐).
+
+| Activity | What it shows |
+|---|---|
+| ⭐ [Incident Handler's Journal](../activities/incident-handlers-journal/) | Keeping a journal of incidents and tools with the 5 W's |
+| [Wireshark vs tcpdump](../activities/wireshark-tcpdump-diagram/) | Comparing two packet sniffers in a diagram |
+| [Pyramid of Pain](../activities/pyramid-of-pain/) | Checking a file on VirusTotal and ranking its indicators |
+| [Phishing Alert Ticket](../activities/phishing-alert-ticket/) | Judging a phishing alert and escalating it |
+
 ## What I learned
 I learned that detection is only useful if it leads to a clear next step. The lifecycle gave me a simple order to follow: prepare, detect, contain, then learn from it. I also learned how analysts work with packets, hashes, logs and SIEM queries to confirm whether an alert is real, and why careful documentation is part of the job and not an extra.

@@ -85,6 +85,10 @@ Hands-on activities from the Google Cybersecurity Certificate. ⭐ marks the cou
 | 14 | [Vulnerability Assessment Report](coursera-google-cybersecurity/activities/vulnerability-assessment-report/) | Ranking threats to a public database server and planning fixes | Course 5 | ⭐ Portfolio activity |
 | 15 | [Parking Lot USB Exercise](coursera-google-cybersecurity/activities/parking-lot-usb-exercise/) | Thinking like an attacker about a found USB drive | Course 5 | Hands-on activity |
 | 16 | [PASTA Threat Model](coursera-google-cybersecurity/activities/pasta-threat-model/) | Applying the seven PASTA stages to a marketplace app | Course 5 | Hands-on activity |
+| 17 | [Incident Handler's Journal](coursera-google-cybersecurity/activities/incident-handlers-journal/) | Keeping a journal of incidents and tools with the 5 W's | Course 6 | ⭐ Portfolio activity |
+| 18 | [Wireshark vs tcpdump](coursera-google-cybersecurity/activities/wireshark-tcpdump-diagram/) | Comparing two packet sniffers in a diagram | Course 6 | Hands-on activity |
+| 19 | [Pyramid of Pain](coursera-google-cybersecurity/activities/pyramid-of-pain/) | Checking a file on VirusTotal and ranking its indicators | Course 6 | Hands-on activity |
+| 20 | [Phishing Alert Ticket](coursera-google-cybersecurity/activities/phishing-alert-ticket/) | Judging a phishing alert and escalating it | Course 6 | Hands-on activity |
 
 ## 📝 Lab write-ups
 
