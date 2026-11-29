@@ -45,7 +45,7 @@ In a SYN flood, the attacker sends a huge number of SYN packets. The server trie
 
 ## 💡 What I learned
 
-This activity showed me how a normal TCP handshake can be turned into a weakness. I learned to connect what the logs show (many SYN requests and a server that stops answering) with the real effect on a visitor (a timeout). It also made the difference between a DoS attack and a normal traffic spike clearer.
+The log showed a flood of SYN requests and a server that stopped answering. For a visitor, that looks like a timeout. A normal busy day doesn't look like this, because here the handshakes never finish.
 
 ---
 

@@ -48,7 +48,7 @@ If a firewall is not configured properly and has no rules, attacks such as DoS c
 
 ## 💡 What I learned
 
-This activity let me use the NIST CSF on a real kind of incident instead of only reading about it. The five functions gave me a clear order to think in, from understanding what happened to getting back to normal and preventing a repeat.
+The five NIST CSF functions gave me an order to work through: what happened, how to block it, how to spot it sooner, how to react and how to recover. The root cause here was simple. The firewall had no rules.
 
 ---
 

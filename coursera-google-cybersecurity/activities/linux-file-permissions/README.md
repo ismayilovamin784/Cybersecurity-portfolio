@@ -60,7 +60,9 @@ I checked the permissions with `ls -la`, then used `chmod` three times to match 
 
 ## 💡 What I learned
 
-This activity made file permissions practical for me. I learned to read the permissions string quickly, to change only the permission that is wrong, and to check the result afterwards. It also showed me why permissions matter for security: a file that is writable by everyone, or a directory that the wrong group can open, is an easy gap to fix once you know where to look.
+A permission string has ten characters: the file type, then owner, group and other. I changed only the permission that was wrong and listed the file again to check.
+
+A file that everyone can write to, or a directory the wrong group can open, is an easy gap to close once you know where to look.
 
 ---
 

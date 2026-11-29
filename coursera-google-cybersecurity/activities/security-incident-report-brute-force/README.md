@@ -53,7 +53,7 @@ Use **two-factor authentication (2FA)**. Even if someone guesses or learns the p
 
 ## 💡 What I learned
 
-This activity showed me how one weak password can lead to a chain of problems: a hacked site, harmed customers and a lot of cleanup work. I also learned how to read a packet capture in order (DNS, then HTTP, then the redirect) to rebuild what happened.
+One weak password led to a chain of problems: a hacked site, harmed customers and a lot of cleanup. The packet capture reads best in order: DNS, then HTTP, then the redirect.
 
 ---
 

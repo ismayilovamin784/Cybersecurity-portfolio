@@ -54,7 +54,7 @@ For the two tool entries the 5 W's do not apply, because they describe a tool an
 
 ## 💡 What I learned
 
-The journal made me slow down and write each incident in the same simple order. Asking who, what, when, where and why kept my notes clear, and it is a habit I would like to keep. It also showed me that the same pattern appears again and again: someone clicks a link, and a small mistake becomes an incident.
+Writing every incident as who, what, when, where and why kept my entries short and easy to compare. Both incident entries began with an email and a person, which is why employee training came up in my notes twice.
 
 ---
 

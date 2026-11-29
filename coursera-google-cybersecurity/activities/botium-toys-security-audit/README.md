@@ -110,11 +110,9 @@ A few weak controls affect several rules at once. For example, missing encryptio
 
 ## 💡 What I learned
 
-In this project I learned how a security audit works step by step: first define the scope and goals, then look at the company's assets and risks, and then check each control and compliance requirement with evidence from the report. I learned that controls come in different kinds (administrative, technical and physical) and that they work together, so one missing control can leave a gap even when others are strong.
+The checklist showed a pattern. Botium Toys had physical security and basic protection like a firewall and antivirus, but almost nothing protecting the data itself: no encryption, no backups and too much employee access to customer data. A few gaps like these hit several rules at once, such as PCI DSS, GDPR and SOC.
 
-What surprised me most was that Botium Toys had good physical security and basic protection like a firewall and antivirus, but weak protection for the data itself: no encryption, no backups and too much employee access to customer data. This showed me that a few weak controls can create problems for several rules at once, like PCI DSS, GDPR and SOC.
-
-Finally, I practiced turning my findings into clear recommendations, starting with the most important ones: limiting access, using strong passwords with MFA, and encrypting and backing up data.
+My recommendations start with the most urgent: limit access, use strong passwords with MFA, and encrypt and back up the data.
 
 ---
 

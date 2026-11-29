@@ -45,7 +45,7 @@
 
 ## 💡 What I learned
 
-This activity showed how a shared admin account removes accountability: when something goes wrong, nobody can say who did it. It also showed why least privilege, individual accounts and MFA work best together.
+With a shared admin account, nobody can say who made a change. That's what happened with the payroll record. Separate accounts, least privilege and MFA fix it together.
 
 ---
 

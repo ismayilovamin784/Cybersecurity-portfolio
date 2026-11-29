@@ -46,7 +46,7 @@ The phishing alert was confirmed to be legitimate. The email has a malicious att
 
 ## 💡 What I learned
 
-This activity connected the previous two: the same file, `bfsvc.exe`, that I checked on VirusTotal arrived as an email attachment. I learned that a ticket should say clearly why an alert is real and why it needs to be escalated, so the next analyst can pick it up without guessing.
+The file in this ticket, `bfsvc.exe`, is the one I checked on VirusTotal in the Pyramid of Pain activity. A good ticket says why the alert is real and why it is escalated, so the next analyst doesn't have to guess.
 
 ---
 

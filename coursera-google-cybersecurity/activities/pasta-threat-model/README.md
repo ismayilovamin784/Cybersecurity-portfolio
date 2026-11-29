@@ -42,7 +42,7 @@ The worksheet follows the seven stages of PASTA. The PDF also includes a sample 
 
 ## 💡 What I learned
 
-PASTA gave me a clear order for thinking about threats: start with what the business needs, look at the technology, find the threats and weaknesses, and only then choose controls. It also showed that the same weakness, such as a database that can be attacked with SQL injection, is both a technical and a business risk.
+PASTA goes in order: business needs, technology, threats and weaknesses, and only then controls. A database open to SQL injection is both a technical problem and a business problem.
 
 ---
 

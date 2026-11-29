@@ -35,7 +35,7 @@
 
 ## 💡 What I learned
 
-The two tools are not rivals. tcpdump is the quick way to capture traffic on a server, and Wireshark is where I can study the capture in detail. Drawing the diagram helped me remember which one to reach for in each situation.
+tcpdump is the quick way to capture traffic on a server with no desktop. Wireshark is where the capture gets studied afterwards. They work together more than they compete.
 
 ---
 

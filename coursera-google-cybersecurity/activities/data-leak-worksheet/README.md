@@ -58,7 +58,7 @@ The NIST CSF is organized like a tree: a broad function (Protect) branches into 
 
 ## 💡 What I learned
 
-One small mistake, forgetting to remove access, led to a public leak. I learned that good access control should not depend on people remembering things. Automatic expiry and role-based access protect the data even when someone makes a mistake.
+One small mistake, forgetting to remove access, ended in a public leak. Good access control shouldn't depend on someone remembering. Automatic expiry and role-based access cover for that mistake.
 
 ---
 

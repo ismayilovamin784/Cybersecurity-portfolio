@@ -50,7 +50,7 @@ The bank's funds can be put at risk through the people who handle its data, sinc
 
 ## 💡 What I learned
 
-A risk register turns a long list of worries into a ranked list. Scoring each risk by likelihood and severity showed me why a publicly accessible database matters more than an unlocked safe in a low-crime area, even though both are real problems.
+Scoring every risk by likelihood and severity turns a list of worries into a ranking. That's why a publicly accessible database ranks above an unlocked safe in a low-crime area, even though both are real problems.
 
 ---
 

@@ -53,7 +53,7 @@ A flood against the DNS server is possible, but unlikely. An overloaded server u
 
 ## 💡 What I learned
 
-I learned to follow a request step by step through a log: DNS first, then the web connection. I also learned that the exact error message is a clue. An ICMP "port unreachable" points to a closed port or a blocking rule, while a plain timeout points more toward overload.
+I followed one request through the log: DNS first, then the web connection. The exact error was the clue. An ICMP "port unreachable" points to a closed port or a blocking rule, while a plain timeout points more toward overload.
 
 ---
 

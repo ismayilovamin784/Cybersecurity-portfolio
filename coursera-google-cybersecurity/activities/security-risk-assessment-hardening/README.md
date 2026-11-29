@@ -45,7 +45,7 @@ Applied regularly and consistently, these measures make a repeat breach much har
 
 ## 💡 What I learned
 
-I learned that hardening is mostly about closing simple gaps: rules that were never written, passwords that were never changed and accounts that were shared. I also learned that no single measure is enough, so layering them gives better protection.
+Most of the fixes were simple gaps: firewall rules that were never written, passwords that were never changed and accounts that were shared. No single measure is enough, so I combined several.
 
 ---
 

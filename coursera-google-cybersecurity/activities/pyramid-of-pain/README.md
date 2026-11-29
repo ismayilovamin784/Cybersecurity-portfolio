@@ -47,7 +47,7 @@ The pyramid ranks indicators by how much it hurts an attacker when a defender bl
 
 ## 💡 What I learned
 
-I learned to look at several signals together instead of trusting one number. The detections, the community score and the file description all pointed the same way. I also learned why defenders should aim for behavior (TTPs) and not only hashes: an attacker can change a hash in seconds, but changing how they work takes real effort.
+No single number settled it. The detections, the community score and the file description all said malicious. A hash is easy for an attacker to change, but behavior (TTPs) is hard to change, so it's the better thing to detect.
 
 ---
 

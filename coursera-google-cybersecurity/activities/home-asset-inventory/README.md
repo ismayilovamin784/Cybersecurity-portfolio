@@ -48,7 +48,9 @@
 
 ## 💡 What I learned
 
-The most sensitive assets in my inventory are the desktop and the storage device, because they hold private photos, passwords and emails. The router is the only asset that is always connected, which makes it important to protect. I also learned that a classification is not just a label: it decides how much protection an asset needs and who is allowed to reach it.
+In my inventory the desktop and the storage device are the most sensitive, because they hold private photos, passwords and emails. The router is the only asset that is always connected, so it matters too.
+
+A classification is more than a label. It decides how much protection an asset gets and who can reach it.
 
 ---
 

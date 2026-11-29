@@ -45,7 +45,7 @@ Controls that could reduce these risks:
 
 ## 💡 What I learned
 
-A lost USB drive is not just a lost file. It can leak personal information, and a drive left on purpose can be a way to attack an organization. It also showed me why personal and work files should be kept apart.
+A lost USB drive can leak personal information. One left on purpose can be a way into an organization. Keeping personal and work files apart limits the damage either way.
 
 ---
 
