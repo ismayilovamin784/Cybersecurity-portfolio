@@ -66,7 +66,7 @@ Details: [certifications/](certifications/)
 
 The portfolio activities from the Google certificate. Each one is a short report with its PDF.
 
-| Activity | What I did | Report |
+| Activity | What it is | Report |
 |---|---|---|
 | **Incident Handler's Journal** | Four journal entries: two incidents, Suricata and Splunk | [Read](coursera-google-cybersecurity/activities/incident-handlers-journal/) |
 | **Incident Report Analysis** | An ICMP flood walked through the five NIST CSF functions | [Read](coursera-google-cybersecurity/activities/incident-report-analysis-nist-csf/) |
