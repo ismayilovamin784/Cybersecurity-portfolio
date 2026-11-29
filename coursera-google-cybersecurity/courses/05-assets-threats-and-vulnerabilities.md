@@ -58,13 +58,13 @@ Seven hands-on activities came from this course. The vulnerability assessment re
 
 | Activity | What it shows |
 |---|---|
-| [Home Asset Inventory](../activities/home-asset-inventory/) | Classifying devices on a home network by sensitivity |
-| [Risk Register: Bank](../activities/risk-register-bank/) | Scoring and ranking risks by likelihood and severity |
-| [Data Leak Worksheet: Least Privilege](../activities/data-leak-worksheet/) | Finding a failed control in a data leak (NIST AC-6) |
-| [Access Control Worksheet](../activities/access-control-worksheet/) | Investigating a suspicious payroll change and fixing access |
-| ⭐ [Vulnerability Assessment Report](../activities/vulnerability-assessment-report/) | Ranking threats to a public database server and planning fixes |
-| [Parking Lot USB Exercise](../activities/parking-lot-usb-exercise/) | Thinking like an attacker about a found USB drive |
-| [PASTA Threat Model](../activities/pasta-threat-model/) | Applying the seven PASTA stages to a marketplace app |
+| [Home Asset Inventory](../activities/home-asset-inventory/) | Devices on a home network, sorted by how sensitive they are |
+| [Risk Register: Bank](../activities/risk-register-bank/) | A bank's risks ranked by likelihood and severity |
+| [Data Leak Worksheet: Least Privilege](../activities/data-leak-worksheet/) | A data leak and the control that failed (least privilege, NIST AC-6) |
+| [Access Control Worksheet](../activities/access-control-worksheet/) | A suspicious payroll change, and how to fix who has access |
+| ⭐ [Vulnerability Assessment Report](../activities/vulnerability-assessment-report/) | Threats to a public database server, ranked, with fixes |
+| [Parking Lot USB Exercise](../activities/parking-lot-usb-exercise/) | What could happen when someone finds a USB drive |
+| [PASTA Threat Model](../activities/pasta-threat-model/) | A threat model for a marketplace app in seven PASTA stages |
 
 ## What I learned
 Classifying assets, and why encryption, hashing and access control protect them. How vulnerabilities are found and managed. How phishing, malware and injection work. The course ends with threat modeling, which means thinking about how something could be attacked before it's built. That's cheaper than fixing a breach later.

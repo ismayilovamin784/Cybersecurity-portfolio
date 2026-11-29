@@ -45,10 +45,10 @@ Four activities came from this course. The incident handler's journal is a portf
 
 | Activity | What it shows |
 |---|---|
-| ⭐ [Incident Handler's Journal](../activities/incident-handlers-journal/) | Keeping a journal of incidents and tools with the 5 W's |
-| [Wireshark vs tcpdump](../activities/wireshark-tcpdump-diagram/) | Comparing two packet sniffers in a diagram |
-| [Pyramid of Pain](../activities/pyramid-of-pain/) | Checking a file on VirusTotal and ranking its indicators |
-| [Phishing Alert Ticket](../activities/phishing-alert-ticket/) | Judging a phishing alert and escalating it |
+| ⭐ [Incident Handler's Journal](../activities/incident-handlers-journal/) | Four journal entries: two incidents, Suricata and Splunk |
+| [Wireshark vs tcpdump](../activities/wireshark-tcpdump-diagram/) | Wireshark and tcpdump compared in one diagram |
+| [Pyramid of Pain](../activities/pyramid-of-pain/) | A suspicious file checked on VirusTotal and placed on the pyramid |
+| [Phishing Alert Ticket](../activities/phishing-alert-ticket/) | A phishing alert, judged and escalated |
 
 ## What I learned
 Detection only helps when there is a next step, so the lifecycle (prepare, detect, contain, learn) is the order to follow. Analysts confirm an alert with packets, hashes, logs and SIEM queries, and they write everything down.

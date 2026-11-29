@@ -60,8 +60,8 @@ Two portfolio activities (⭐) came from this course:
 
 | Activity | What it shows |
 |---|---|
-| ⭐ [File Permissions in Linux](../activities/linux-file-permissions/) | Checking a project directory with `ls -la` and fixing three permission problems with `chmod` |
-| ⭐ [Apply Filters to SQL Queries](../activities/sql-filters/) | Filtering login attempts and employee data with `AND`, `OR`, `NOT` and `LIKE` |
+| ⭐ [File Permissions in Linux](../activities/linux-file-permissions/) | Reading permission strings and fixing the wrong ones with `chmod` |
+| ⭐ [Apply Filters to SQL Queries](../activities/sql-filters/) | Searching login and employee data with AND, OR, NOT and LIKE |
 
 ## What I learned
 Linux without a graphical interface: moving around, reading and searching files and managing permissions. SQL: filtering data and combining tables. Both show up in entry-level work, such as checking logs, finding a suspicious login or finding which devices a user has.

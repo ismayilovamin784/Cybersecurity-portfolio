@@ -57,11 +57,11 @@ Five hands-on activities came from this course. The last one is a portfolio acti
 
 | Activity | What it shows |
 |---|---|
-| [Cybersecurity Incident Report: SYN Flood](../activities/network-attack-analysis-syn-flood/) | Spotting a DoS attack and explaining how it abuses the TCP handshake |
-| [Network Traffic Analysis: DNS and ICMP](../activities/network-traffic-analysis-dns-icmp/) | Reading a `tcpdump` log to find why a website could not be reached |
-| [Security Incident Report: Brute Force and Malware](../activities/security-incident-report-brute-force/) | Documenting a compromised website and recommending 2FA |
-| [Security Risk Assessment: Network Hardening](../activities/security-risk-assessment-hardening/) | Choosing firewall, password and MFA hardening measures |
-| ⭐ [Incident Report Analysis: NIST CSF](../activities/incident-report-analysis-nist-csf/) | Applying the five NIST CSF functions to an ICMP flood |
+| [Cybersecurity Incident Report: SYN Flood](../activities/network-attack-analysis-syn-flood/) | A server stopped answering, and the logs showed why |
+| [Network Traffic Analysis: DNS and ICMP](../activities/network-traffic-analysis-dns-icmp/) | Why a website would not load, read from a tcpdump log |
+| [Security Incident Report: Brute Force and Malware](../activities/security-incident-report-brute-force/) | A hacked website traced through a packet capture, with 2FA as my fix |
+| [Security Risk Assessment: Network Hardening](../activities/security-risk-assessment-hardening/) | Which fixes a network needed: firewall rules, passwords and MFA |
+| ⭐ [Incident Report Analysis: NIST CSF](../activities/incident-report-analysis-nist-csf/) | An ICMP flood walked through the five NIST CSF functions |
 
 ## What I learned
 The course moves from theory to real infrastructure: the TCP/IP layers, firewalls, VPNs, proxies, security zones, and attacks such as DoS and IP spoofing. One pattern worth remembering is that many attacks work because a system still has default settings or unneeded services. Basic hardening blocks a lot of them.

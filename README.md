@@ -68,12 +68,12 @@ The portfolio activities from the Google certificate. Each one is a short report
 
 | Activity | What I did | Report |
 |---|---|---|
-| **Incident Handler's Journal** | Journal entries on a ransomware and a phishing incident, plus notes on Suricata and Splunk | [Read](coursera-google-cybersecurity/activities/incident-handlers-journal/) |
-| **Incident Report Analysis** | Applied the five NIST CSF functions to an ICMP flood attack | [Read](coursera-google-cybersecurity/activities/incident-report-analysis-nist-csf/) |
-| **Vulnerability Assessment Report** | Ranked threats to a public database server and planned fixes | [Read](coursera-google-cybersecurity/activities/vulnerability-assessment-report/) |
-| **File Permissions in Linux** | Read permission strings and fixed them with `chmod` | [Read](coursera-google-cybersecurity/activities/linux-file-permissions/) |
-| **Apply Filters to SQL Queries** | Filtered login and employee data with AND, OR, NOT and LIKE | [Read](coursera-google-cybersecurity/activities/sql-filters/) |
-| **Professional Statement** | Wrote down my strengths, values and goals | [Read](coursera-google-cybersecurity/activities/professional-statement/) |
+| **Incident Handler's Journal** | Four journal entries: two incidents, Suricata and Splunk | [Read](coursera-google-cybersecurity/activities/incident-handlers-journal/) |
+| **Incident Report Analysis** | An ICMP flood walked through the five NIST CSF functions | [Read](coursera-google-cybersecurity/activities/incident-report-analysis-nist-csf/) |
+| **Vulnerability Assessment Report** | Threats to a public database server, ranked, with fixes | [Read](coursera-google-cybersecurity/activities/vulnerability-assessment-report/) |
+| **File Permissions in Linux** | Reading permission strings and fixing the wrong ones with `chmod` | [Read](coursera-google-cybersecurity/activities/linux-file-permissions/) |
+| **Apply Filters to SQL Queries** | Searching login and employee data with AND, OR, NOT and LIKE | [Read](coursera-google-cybersecurity/activities/sql-filters/) |
+| **Professional Statement** | A short statement about who I am and why I chose this field | [Read](coursera-google-cybersecurity/activities/professional-statement/) |
 
 There are 14 more hands-on activities (security audit, network traffic, risk register, threat modeling, Pyramid of Pain and others): [see all of them](coursera-google-cybersecurity/activities/#-other-hands-on-activities). Company scenarios in them are fictional and used for practice.
 
